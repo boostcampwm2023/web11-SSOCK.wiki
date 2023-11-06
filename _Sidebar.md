@@ -2,6 +2,12 @@
 
 ### [🐣 개발일지](https://github.com/boostcampwm2023/web11-SSOCK/wiki/%F0%9F%90%A3-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 
+### [🥊 그라운드룰 by Notion](https://delicious-halloumi-7ae.notion.site/TODO-5755ab5457d843129355de5b4e22a538?pvs=4)
+
+### [📝 깃허브 컨벤션 by Notion](https://delicious-halloumi-7ae.notion.site/TODO-35419f77b8fb4cf0b6dc62776540062a?pvs=4)
+
+### [🧑‍💻 코딩 및 브랜치 컨벤션 by Notion](https://delicious-halloumi-7ae.notion.site/TODO-3e94a37008054e1dbf069924e4b326d1?pvs=4)
+
 ### [💡 스프린트 회의록](https://github.com/boostcampwm2023/web11-SSOCK/wiki/%F0%9F%92%A1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D%ED%9A%8C%EC%9D%98-%E2%80%90-MON)
 
 ### [🗣️ 데일리 스크럼 by Notion](https://delicious-halloumi-7ae.notion.site/67b6a48e5f7a47e9ba85166adf818b30?v=c8af2153a9544f16a82e2f68ef7f3efd&pvs=4)
