@@ -1,4 +1,4 @@
-## [🎅 소개](https://github.com/boostcampwm2023/web11-SSOCK/wiki)
+## [🎅 스노우볼 속 내 마음](https://github.com/boostcampwm2023/web11-SSOCK/wiki)
 
 ### [💡 스프린트 계획회의](https://github.com/boostcampwm2023/web11-SSOCK/wiki/%F0%9F%92%A1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D%ED%9A%8C%EC%9D%98-%E2%80%90-MON)
 
