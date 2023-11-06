@@ -4,4 +4,4 @@
 
 ### [🐣 개발일지](https://github.com/boostcampwm2023/web11-SSOCK/wiki/%F0%9F%90%A3-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 
-### [🗣️ 데일리 스크럼](https://delicious-halloumi-7ae.notion.site/67b6a48e5f7a47e9ba85166adf818b30?v=c8af2153a9544f16a82e2f68ef7f3efd&pvs=4)
+### [🗣️ 데일리 스크럼 by Notion](https://delicious-halloumi-7ae.notion.site/67b6a48e5f7a47e9ba85166adf818b30?v=c8af2153a9544f16a82e2f68ef7f3efd&pvs=4)
