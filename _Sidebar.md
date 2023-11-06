@@ -7,11 +7,10 @@
 ### [🪄 주간 리뷰 및 회고](https://github.com/boostcampwm2023/web11-SSOCK/wiki/%F0%9F%AA%84-%EC%A3%BC%EA%B0%84-%EB%A6%AC%EB%B7%B0-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
 
 ---
-
-### [🎨 디자인](https://www.figma.com/file/eWXjDR0gbPssSfKfqyZvMX/%EC%8A%A4%EB%85%B8%EC%9A%B0%EB%B3%BC-ssock-%EB%82%B4-%EB%A7%88%EC%9D%8C?type=design&node-id=0%3A1&mode=design&t=kPu4iLjPMYaYoxYm-1)
-
 ### [🔖 Notion](https://delicious-halloumi-7ae.notion.site/SSOCK-By-SSOCK-ada468a8b135435bb8acc1c50a2a9c0c?pvs=4)
 - [🥊 그라운드룰](https://delicious-halloumi-7ae.notion.site/TODO-5755ab5457d843129355de5b4e22a538?pvs=4)
 - [📝 깃허브 컨벤션](https://delicious-halloumi-7ae.notion.site/TODO-35419f77b8fb4cf0b6dc62776540062a?pvs=4)
 - [🧑‍💻 코딩 및 브랜치 컨벤션](https://delicious-halloumi-7ae.notion.site/TODO-3e94a37008054e1dbf069924e4b326d1?pvs=4)
 - [🗣️ 데일리 스크럼](https://delicious-halloumi-7ae.notion.site/67b6a48e5f7a47e9ba85166adf818b30?v=c8af2153a9544f16a82e2f68ef7f3efd&pvs=4)
+
+### [🎨 디자인](https://www.figma.com/file/eWXjDR0gbPssSfKfqyZvMX/%EC%8A%A4%EB%85%B8%EC%9A%B0%EB%B3%BC-ssock-%EB%82%B4-%EB%A7%88%EC%9D%8C?type=design&node-id=0%3A1&mode=design&t=kPu4iLjPMYaYoxYm-1)
