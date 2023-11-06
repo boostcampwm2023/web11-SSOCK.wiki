@@ -1,7 +1,6 @@
 ```git
  🎯 이번주 팀의 목표
- 🪄 기능
- 🧾 작업 크기
+ 🔍 기능
  ✍️ 담당자
 ```
 
@@ -15,7 +14,7 @@
 - [코딩 및 브랜치 컨벤션](https://delicious-halloumi-7ae.notion.site/TODO-3e94a37008054e1dbf069924e4b326d1?pvs=4) 정하기
 - README 최소 내용 작성
 
- 🪄 기능
+ 🔍 기능
 - FE ➡️ CRA with typescript
 - BE ➡️ Database orm(?) 준비
 - 디자인 ➡️ UI 배경화면 논의, 장식 고르는 로직 정리, 클릭 후 이벤트 논의
