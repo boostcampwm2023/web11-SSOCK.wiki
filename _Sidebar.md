@@ -4,6 +4,8 @@
 
 ### [💡 스프린트 회의록](https://github.com/boostcampwm2023/web11-SSOCK/wiki/%F0%9F%92%A1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D%ED%9A%8C%EC%9D%98-%E2%80%90-MON)
 
+### [🪄 주간 리뷰 및 회고](https://github.com/boostcampwm2023/web11-SSOCK/wiki/%F0%9F%AA%84-%EC%A3%BC%EA%B0%84-%EB%A6%AC%EB%B7%B0-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
+
 ### [🎨 디자인](https://www.figma.com/file/eWXjDR0gbPssSfKfqyZvMX/%EC%8A%A4%EB%85%B8%EC%9A%B0%EB%B3%BC-ssock-%EB%82%B4-%EB%A7%88%EC%9D%8C?type=design&node-id=0%3A1&mode=design&t=kPu4iLjPMYaYoxYm-1)
 
 ### [🔖 Notion](https://delicious-halloumi-7ae.notion.site/SSOCK-By-SSOCK-ada468a8b135435bb8acc1c50a2a9c0c?pvs=4)
