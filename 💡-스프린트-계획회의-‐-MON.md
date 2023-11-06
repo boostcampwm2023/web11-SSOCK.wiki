@@ -12,7 +12,7 @@
 - 저장소 생성
 - [그라운드룰](https://delicious-halloumi-7ae.notion.site/TODO-5755ab5457d843129355de5b4e22a538?pvs=4) 정하기
 - [깃허브 컨벤션](https://delicious-halloumi-7ae.notion.site/TODO-35419f77b8fb4cf0b6dc62776540062a?pvs=4) 정하기
-- [코딩 및 브랜치 컨벤션](https://delicious-halloumi-7ae.notion.site/TODO-3e94a37008054e1dbf069924e4b326d1?pvs=4)
+- [코딩 및 브랜치 컨벤션](https://delicious-halloumi-7ae.notion.site/TODO-3e94a37008054e1dbf069924e4b326d1?pvs=4) 정하기
 - README 최소 내용 작성
 
  🪄 기능
