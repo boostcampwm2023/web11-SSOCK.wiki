@@ -11,6 +11,7 @@
 - [🧑‍💻 코드/브랜치 컨벤션](https://delicious-halloumi-7ae.notion.site/TODO-3e94a37008054e1dbf069924e4b326d1?pvs=4)
 
 ## 📄 기획
+- [☘️ 기획서](https://delicious-halloumi-7ae.notion.site/1562397628e946af8079141976c2c05f?pvs=4)
 - [🎨 디자인](https://www.figma.com/file/eWXjDR0gbPssSfKfqyZvMX/%EC%8A%A4%EB%85%B8%EC%9A%B0%EB%B3%BC-ssock-%EB%82%B4-%EB%A7%88%EC%9D%8C?type=design&node-id=7-662&mode=design&t=VD8sIMOF7c2kEBFT-0)
 
 ## ✒️ 기록
