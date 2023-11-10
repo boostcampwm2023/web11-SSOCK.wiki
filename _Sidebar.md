@@ -18,5 +18,5 @@
 
 ## ✒️ 기록
 - [💡 스프린트 계획](https://github.com/boostcampwm2023/web11-SSOCK/wiki/%F0%9F%92%A1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
-- [✍ 주간 리뷰 및 회고](https://github.com/boostcampwm2023/web11-SSOCK/wiki/%E2%9C%8D-%EC%A3%BC%EA%B0%84-%EB%A6%AC%EB%B7%B0-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
+- [✍ 주간 회고](https://github.com/boostcampwm2023/web11-SSOCK/wiki/%E2%9C%8D-%EC%A3%BC%EA%B0%84-%EB%A6%AC%EB%B7%B0-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
 - [🗣️ 데일리 스크럼](https://delicious-halloumi-7ae.notion.site/67b6a48e5f7a47e9ba85166adf818b30?v=c8af2153a9544f16a82e2f68ef7f3efd&pvs=4)
