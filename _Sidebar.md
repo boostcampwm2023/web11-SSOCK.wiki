@@ -17,6 +17,7 @@
 <!-- (https://www.figma.com/file/eWXjDR0gbPssSfKfqyZvMX/%EC%8A%A4%EB%85%B8%EC%9A%B0%EB%B3%BC-ssock-%EB%82%B4-%EB%A7%88%EC%9D%8C?type=design&node-id=7-662&mode=design&t=VD8sIMOF7c2kEBFT-0) -->
 
 ## ✒️ 기록
+- [🔙 백로그](https://delicious-halloumi-7ae.notion.site/bb4f7bbba3b147a39cd425c70a187049?pvs=4)
 - [💡 스프린트 계획](https://github.com/boostcampwm2023/web11-SSOCK/wiki/%F0%9F%92%A1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 - [✍ 주간 회고](https://github.com/boostcampwm2023/web11-SSOCK/wiki/%E2%9C%8D-%EC%A3%BC%EA%B0%84-%EB%A6%AC%EB%B7%B0-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
 - [🗣️ 데일리 스크럼](https://delicious-halloumi-7ae.notion.site/67b6a48e5f7a47e9ba85166adf818b30?v=c8af2153a9544f16a82e2f68ef7f3efd&pvs=4)
