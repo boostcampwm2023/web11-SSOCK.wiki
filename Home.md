@@ -3,18 +3,18 @@
 갬성 낭만 산타 SSOCK
 
 ## 팀원
-<table>
-  <th>J034</th>
-  <th>J064</th>
-  <th>J082</th>
-  <th>J074</th>
-  <th>J160</th>
+<table align="center" width="100%">
+  <th width="20%">J034</th>
+  <th width="20%">J064</th>
+  <th width="20%">J082</th>
+  <th width="20%">J074</th>
+  <th width="20%">J160</th>
   <tr>
-    <td><img src="https://avatars.githubusercontent.com/u/98443541?v=5" width="140" height="140"/></td>
-    <td><img src="https://avatars.githubusercontent.com/u/96722691?v=5" width="140" height="140"/></td>
-    <td><img src="https://avatars.githubusercontent.com/u/62386148?v=5" width="140" height="140"/></td>
-    <td><img src="https://avatars.githubusercontent.com/u/83938394?v=5" width="140" height="140"/></td>
-    <td><img src="https://avatars.githubusercontent.com/u/33882299?v=5" width="140" height="140"/></td>
+    <td><img src="https://avatars.githubusercontent.com/u/98443541?v=5"/></td>
+    <td><img src="https://avatars.githubusercontent.com/u/96722691?v=5"/></td>
+    <td><img src="https://avatars.githubusercontent.com/u/62386148?v=5"/></td>
+    <td><img src="https://avatars.githubusercontent.com/u/83938394?v=5"/></td>
+    <td><img src="https://avatars.githubusercontent.com/u/33882299?v=5"/></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/kcwww">김찬우</a>
@@ -33,6 +33,13 @@
     <td align="center">Front-End</td>
     <td align="center">Back-End</td>
     <td align="center">Back-End</td>
+  </tr>
+  <tr>
+    <td align="center">잘 부탁드려요<br/>연말<br/>-낭만사냥꾼-</td>
+    <td align="center">나도 3D사이트,,<br/>할 수 있다,,🔥</td>
+    <td align="center">안녕하세요<br/>저는 오승엽입니다<br/>누군가는<br/>해야하잖아🤯</td>
+    <td align="center">Back-End</td>
+    <td align="center">백린이<br/>최진수입니다</td>
   </tr>
 </table>
 
