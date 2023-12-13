@@ -4,6 +4,8 @@
 
 ### [🔖 Notion](https://delicious-halloumi-7ae.notion.site/SSOCK-By-SSOCK-ada468a8b135435bb8acc1c50a2a9c0c?pvs=4)
 
+### [❓ 사용법]
+
 
 ## 🚀 규칙
 - [🥊 그라운드룰](https://delicious-halloumi-7ae.notion.site/TODO-5755ab5457d843129355de5b4e22a538?pvs=4)
