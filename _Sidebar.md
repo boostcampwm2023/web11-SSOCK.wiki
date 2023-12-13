@@ -4,7 +4,7 @@
 
 ### [🔖 Notion](https://delicious-halloumi-7ae.notion.site/SSOCK-By-SSOCK-ada468a8b135435bb8acc1c50a2a9c0c?pvs=4)
 
-### [❓ 사용법](https://github.com/boostcampwm2023/web11-SSOCK/wiki/%E2%9D%93-%EC%82%AC%EC%9A%A9%EB%B2%95)
+### [❓ 설명서](https://github.com/boostcampwm2023/web11-SSOCK/wiki/%E2%9D%93-%EC%84%A4%EB%AA%85%EC%84%9C)
 
 
 ## 🚀 규칙
